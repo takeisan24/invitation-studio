@@ -71,6 +71,11 @@ Không cần biến nào để chạy thử: khi thiếu `BLOB_READ_WRITE_TOKEN`
 npm test
 ```
 
+Kiểm tra đầy đủ trước khi mở PR (lint → `tsc --noEmit` → test → build, dừng ở bước lỗi đầu tiên):
+```bash
+npm run ci:local
+```
+
 ### 5. Khởi động môi trường dev
 ```bash
 npm run dev
