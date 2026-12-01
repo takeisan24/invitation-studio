@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "ci:local": "npm run lint && npx tsc --noEmit && npm test && npm run build && echo CI_LOCAL_OK"
   },
   "dependencies": {
     "@types/lz-string": "^1.3.34",
